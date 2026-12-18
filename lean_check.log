@@ -1,0 +1,11 @@
+ℹ [3006/3007] Replayed GraphSearch
+info: GraphSearch.lean:171:0: 'Sweep.tickets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:172:0: 'Sweep.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:173:0: 'Sweep.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:174:0: 'Sweep.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:175:0: 'Sweep.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:176:0: 'Sweep.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:177:0: 'Sweep.repeatLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:178:0: 'Sweep.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphSearch.lean:199:0: 'Sweep.sharpBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3007 jobs).

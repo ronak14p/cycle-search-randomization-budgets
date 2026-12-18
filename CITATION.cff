@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and its verification package."
+title: "Exact randomization budgets for imperfect search on a cycle"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Patel
+    given-names: Ronak
+    affiliation: Avon Labs
+license:
+  - MIT
+  - CC-BY-4.0

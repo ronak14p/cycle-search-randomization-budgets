@@ -1,0 +1,10 @@
+brute n=3 k=2 T=13 D=13 M=1..38 shifts=13
+brute n=4 k=2 T=20 D=5 M=1..29 shifts=5
+triangle [Fraction(5, 9), Fraction(1, 1), Fraction(1, 3)] value 1/3 holes [1, 2, 4, 7]
+M 3 guarantee 1/3
+M 4 guarantee 5/18
+M 5 guarantee 1/3
+M 6 guarantee 1/3
+M 7 guarantee 20/63
+M 8 guarantee 1/3
+PASS 69 LP games, 730 exhaustive ticket optima, 13 coprime pairs, 13 last gaps
